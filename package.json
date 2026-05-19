@@ -1,0 +1,25 @@
+{
+  "name": "fetch-with-retry",
+  "version": "0.1.0",
+  "description": "fetch() wrapper with per-attempt timeout, retry on 502/503/504, optional proxy fallback, and pluggable auth/observability hooks.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src/", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "echo 'no tests yet — see README example'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dpkdhingra91/fetch-with-retry.git"
+  },
+  "keywords": ["fetch", "retry", "timeout", "abort", "browser", "auth", "observability"],
+  "author": "Deepak Dhingra <dpkdhingra91@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/dpkdhingra91/fetch-with-retry/issues"
+  },
+  "homepage": "https://github.com/dpkdhingra91/fetch-with-retry"
+}
